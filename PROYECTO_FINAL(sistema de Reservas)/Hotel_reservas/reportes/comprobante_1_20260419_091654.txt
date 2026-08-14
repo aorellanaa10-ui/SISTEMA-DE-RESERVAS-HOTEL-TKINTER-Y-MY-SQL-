@@ -1,0 +1,18 @@
+============================================================
+         HOTEL RESERVAS - REPORTE
+         Fecha: 19/04/2026  09:16:54
+============================================================
+          COMPROBANTE DE RESERVA
+
+  Id                : 1
+  Cliente_id        : 3
+  Habitacion_id     : 2
+  Fecha_entrada     : 2026-04-19
+  Fecha_salida      : 2026-04-21
+  Noches            : 2
+  Total             : 90.00
+  Estado            : activa
+  Observaciones     : nd
+  Created_at        : 2026-04-19 09:16:44
+
+¡Gracias por hospedarse con nosotros!
